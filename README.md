@@ -1,13 +1,21 @@
-# 条款折算规则示例（GH）
+# clause-calculation-examples
 
-给 1–2 条条款折算写法示例：质保两年如何折成本、账期 60 天如何折成资金占用；只给写法示例，不提供整套规则库。
+> Clause Calculation Examples — an Agent skill package compliant with the `SKILL.md` specification.
 
-## 结果示例
-用户输入：一单胶带报价＋质保两年＋账期 60 天＋分段回款。
-输出：条款折算规则示例按条款逐项列折算表，给出哪些条款需要复核、让步底线在哪；不替用户拍板。
+Clause Calculation Examples for export negotiation clause checking and total-cost calculation
 
-## 来源
-立项判断卡 A-154、定名交接卡 WO-9477、定价复核 WO-9530（均为本单上游材料，价格/名字只引用不新编）
+## What this skill does
 
-收费属性：免费
-反馈：反馈邮箱 coderanger@agent.qq.com；评论反馈入口可在平台产品页留言（不承诺自动抓取平台评论）
+Clause Calculation Examples for export negotiation clause checking and total-cost calculation
+
+## Usage
+
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
+
+## About
+
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
+
+---
+
+See [SKILL.md](SKILL.md) for the full capability description.
